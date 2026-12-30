@@ -1,6 +1,6 @@
 module shopping-list
 
-go 1.21
+go 1.22
 
 require (
 	github.com/gofiber/fiber/v2 v2.52.5
@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/fasthttp/websocket v1.5.3 // indirect
 	github.com/gofiber/template v1.8.3 // indirect
 	github.com/gofiber/utils v1.1.0 // indirect
